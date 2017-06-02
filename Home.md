@@ -19,8 +19,8 @@ Welcome to the bookit-web wiki!
 
 **June 28 - July 5**
 
-	Edit bookings
-    Failed bookings email
+	Ability to Edit bookings
+    Receive an email when a booking fails
     Ability to mark meetings "private"
 
 **July 5 - 12**
