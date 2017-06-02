@@ -5,7 +5,7 @@ Welcome to the bookit-web wiki!
 **June 7 - 14**
 
 	Auth  - Designit users (primary user base)
-	Admin - locking rooms (making room un-bookable)
+	Admin - Ability to lock rooms (rendering a room un-bookable)
 
 **June 14 - 21**
 
