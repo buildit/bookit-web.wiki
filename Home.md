@@ -28,5 +28,5 @@ Welcome to the bookit-web wiki!
 	Wrap up
 
 **Risk(s)**
-* Microsoft modeling: we have assumptions on the problems we are seeing now but are in the process of deciphering these issues. If our assumptions are incorrect, this could open a can of worms.
+* Microsoft modeling: we have assumptions on the problems we are seeing now but are in the process of deciphering these issues. If our assumptions are incorrect, this could mean more work on the backend which could extend the project further. The exact impact of this is to be determined in the next week.
 * server-side codebase
