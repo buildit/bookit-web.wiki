@@ -10,16 +10,18 @@ Welcome to the bookit-web wiki!
 **June 14 - 21**
 
 	Auth - Everyone else
-	Admin - add/delete
+	Admin - Ability to add/delete users
 
 **June 21 - 28** 
 
-	Auth - cleanup
-	Admin - cleanup
+	Auth - Cleanup
+	Admin - Cleanup
 
 **June 28 - July 5**
 
-	Edit bookings, failed bookings email, private bookings
+	Edit bookings
+        Failed bookings email
+        Ability to mark meetings "private"
 
 **July 5 - 12**
 
