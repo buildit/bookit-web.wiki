@@ -20,8 +20,8 @@ Welcome to the bookit-web wiki!
 **June 28 - July 5**
 
 	Edit bookings
-        Failed bookings email
-        Ability to mark meetings "private"
+      Failed bookings email
+      Ability to mark meetings "private"
 
 **July 5 - 12**
 
