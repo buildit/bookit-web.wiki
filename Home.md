@@ -8,6 +8,7 @@ Welcome to the bookit-web wiki!
 	Admin - Ability to add/delete users
 
 **June 14 - 21**
+
 	Auth - Everyone else
 	Admin - Ability to lock rooms (rendering a room un-bookable)
 
