@@ -4,8 +4,9 @@ Welcome to the bookit-web wiki!
 
 **June 7 - 14**
 
-	Auth  - Designit users (primary user base)
-	Admin - Ability to add/delete users
+	Cancel - Finally get the server side working
+        Auth  - Designit users (primary user base)
+	Admin - Ability to add users
 
 **June 14 - 21**
 
