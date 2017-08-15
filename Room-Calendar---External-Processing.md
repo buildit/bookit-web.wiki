@@ -16,7 +16,7 @@ By default, all rooms created in O365 will process meeting requests automaticall
     1. `$Session = New-PSSession -ConfigurationName Microsoft.Exchange -ConnectionUri https://outlook.office365.com/powershell-liveid/ -Credential $UserCredential -Authentication Basic -AllowRedirection`
     1. `Import-PSSession $Session`
 1. Get a list of all room mailboxes
-    1. `GetMailbox -RecipientTypeDetails RoomMailBox` - take note of the alias of the room you want to modify
+    1. `Get-Mailbox -RecipientTypeDetails RoomMailBox` - take note of the alias of the room you want to modify
 1. Get the room's calendar processing properties
     1. `Get-CalendarProcessing <ROOM_ALIAS> | select *` - Look for `ProcessExternalMeetingMessages`
 1. Set the room's external processing property
