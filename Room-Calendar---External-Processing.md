@@ -25,3 +25,10 @@ By default, all rooms created in O365 will process meeting requests automaticall
     1. `Remove-PSSession $Session`
     1. Close Powershell window
     1. Log off of the Windows machine - Don't just close the Remote Desktop session window as that will Disconnect instead (the session will still be alive).
+
+## Attempt to enable Powershell on Mac
+Very recently, Powershell is available cross platform.  Given it's early days, YMMV but we attempted to get this to work via Mac first.  However, the commandlets would hang randomly making for an inefficient experience.  The only way to stop hanging was to kill powershell which left the session dangling.  You are only allowed 3 concurrent sessions w/ Exchange so after 3, you need to wait for previous ones to timeout.  
+1. Install Powershell
+    1. `brew cask install powershell`
+1. Follow the above steps to load the commandlets
+1. At this point, you can execute the `Get-Mailbox` and `Get-CalendarProcessing` but beware that they seem to hang more often than not.
